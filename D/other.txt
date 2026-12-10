@@ -1,4 +1,4 @@
-D other line 01
+D other line 01 edited by control D
 D other line 02
 D other line 03
 D other line 04
