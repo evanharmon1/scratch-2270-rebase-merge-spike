@@ -7,7 +7,7 @@ A other line 06
 A other line 07
 A other line 08
 A other line 09
-A other line 10
+A other line 10 edited on main (variant A)
 A other line 11
 A other line 12
 A other line 13
