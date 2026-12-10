@@ -1,5 +1,5 @@
 C l1 line 01
-C l1 line 02
+C l1 line 02 edited on main (variant C, conflicts with lane C-1)
 C l1 line 03
 C l1 line 04
 C l1 line 05
