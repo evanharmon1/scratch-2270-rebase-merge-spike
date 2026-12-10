@@ -12,7 +12,7 @@ B l1 line 11
 B l1 line 12
 B l1 line 13
 B l1 line 14
-B l1 line 15
+B l1 line 15 edited on main (variant B)
 B l1 line 16
 B l1 line 17
 B l1 line 18
