@@ -1,5 +1,5 @@
 C l1 line 01
-C l1 line 02 edited by lane C-1 commit 1
+C l1 line 02 edited by lane C-1 commit 1 AND on main (variant C, resolved in the catch-up)
 C l1 line 03
 C l1 line 04 edited by lane C-1 commit 2
 C l1 line 05
