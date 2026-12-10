@@ -1,7 +1,7 @@
 B l1 line 01
-B l1 line 02
+B l1 line 02 edited by lane B-1 commit 1
 B l1 line 03
-B l1 line 04
+B l1 line 04 edited by lane B-1 commit 2
 B l1 line 05
 B l1 line 06
 B l1 line 07
